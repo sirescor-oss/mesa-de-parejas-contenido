@@ -1,31 +1,481 @@
 {
-  "version": 1,
-  "actualizado": "2026-11-17",
+  "version": 2,
+  "actualizado": "2026-12-07",
   "refranes": {
-    "es": [],
-    "mx": [],
-    "co": [],
+    "es": [
+      [
+        "Hasta San Antón,",
+        "Pascuas son",
+        "Las fiestas navideñas duran hasta el 17 de enero."
+      ],
+      [
+        "No se ganó Zamora",
+        "en una hora",
+        "Las cosas importantes necesitan tiempo y paciencia."
+      ],
+      [
+        "Más vale ponerse una vez colorado",
+        "que ciento amarillo",
+        "Mejor pasar un mal rato ahora que sufrir mucho después."
+      ]
+    ],
+    "mx": [
+      [
+        "El que nace pa' maceta,",
+        "del corredor no pasa",
+        "Cada uno llega hasta donde le deja su destino."
+      ]
+    ],
+    "co": [
+      [
+        "El que es buen gallo,",
+        "en cualquier gallinero canta",
+        "Quien vale de verdad destaca en cualquier sitio."
+      ]
+    ],
     "ar": [],
-    "cl": [],
-    "en": [],
-    "br": [],
-    "it": [],
-    "fr": [],
-    "de": [],
-    "nl": [],
-    "pl": []
+    "cl": [
+      [
+        "Bueno es el cilantro,",
+        "pero no tanto",
+        "Hasta lo bueno cansa si es demasiado."
+      ]
+    ],
+    "en": [
+      [
+        "A rolling stone",
+        "gathers no moss",
+        "Someone always on the move never settles down."
+      ],
+      [
+        "Waste not,",
+        "want not",
+        "Don't waste things and you won't go short."
+      ],
+      [
+        "Red sky at night,",
+        "shepherd's delight",
+        "A red evening sky promises fine weather tomorrow."
+      ],
+      [
+        "Half a loaf",
+        "is better than no bread",
+        "Getting part of what you want beats nothing."
+      ],
+      [
+        "Christmas comes",
+        "but once a year",
+        "Enjoy special days; they don't come often."
+      ]
+    ],
+    "br": [
+      [
+        "Cada cabeça,",
+        "uma sentença",
+        "Cada pessoa tem a sua opinião."
+      ],
+      [
+        "Águas passadas",
+        "não movem moinho",
+        "O que já passou não deve nos afetar mais."
+      ],
+      [
+        "Quem ama o feio,",
+        "bonito lhe parece",
+        "Quem ama vê beleza na pessoa amada."
+      ],
+      [
+        "Devagar com o andor,",
+        "que o santo é de barro",
+        "Vá com calma, a situação é delicada."
+      ]
+    ],
+    "it": [
+      [
+        "Anno nuovo,",
+        "vita nuova",
+        "Con l'anno che inizia si ricomincia da capo."
+      ],
+      [
+        "Dopo la pioggia",
+        "torna il sereno",
+        "Dopo i momenti difficili arrivano quelli felici."
+      ],
+      [
+        "Chi lascia la strada vecchia per la nuova,",
+        "sa quel che lascia ma non sa quel che trova",
+        "Lasciare il sicuro per l'ignoto è rischioso."
+      ],
+      [
+        "Non tutto il male",
+        "vien per nuocere",
+        "Anche da una disgrazia può nascere qualcosa di buono."
+      ],
+      [
+        "Chi va al mulino",
+        "s'infarina",
+        "Chi frequenta certi ambienti ne porta i segni."
+      ]
+    ],
+    "fr": [
+      [
+        "Noël au balcon,",
+        "Pâques au tison",
+        "Un Noël doux annonce souvent des Pâques froides."
+      ],
+      [
+        "Qui trop embrasse,",
+        "mal étreint",
+        "À vouloir trop faire, on ne réussit rien."
+      ],
+      [
+        "Les absents",
+        "ont toujours tort",
+        "Ceux qui ne sont pas là ne peuvent se défendre."
+      ],
+      [
+        "Plus on est de fous,",
+        "plus on rit",
+        "Plus il y a de monde, plus on s'amuse."
+      ],
+      [
+        "À cœur vaillant,",
+        "rien d'impossible",
+        "Avec du courage, on peut tout surmonter."
+      ]
+    ],
+    "de": [
+      [
+        "Kleinvieh",
+        "macht auch Mist",
+        "Auch kleine Beträge summieren sich."
+      ],
+      [
+        "Wer den Pfennig nicht ehrt,",
+        "ist des Talers nicht wert",
+        "Wer Kleines missachtet, verdient das Große nicht."
+      ],
+      [
+        "Neue Besen",
+        "kehren gut",
+        "Wer neu anfängt, ist besonders eifrig."
+      ],
+      [
+        "Probieren",
+        "geht über Studieren",
+        "Ausprobieren bringt mehr als langes Nachdenken."
+      ],
+      [
+        "Was du nicht willst, dass man dir tu,",
+        "das füg auch keinem andern zu",
+        "Behandle andere so, wie du behandelt werden willst."
+      ]
+    ],
+    "nl": [
+      [
+        "Beter een half ei",
+        "dan een lege dop",
+        "Een beetje is beter dan helemaal niets."
+      ],
+      [
+        "Nieuwe bezems",
+        "vegen schoon",
+        "Wie net begint, werkt extra ijverig."
+      ],
+      [
+        "Wie het eerst komt,",
+        "het eerst maalt",
+        "Wie vroeg is, wordt als eerste geholpen."
+      ],
+      [
+        "Een ezel stoot zich",
+        "geen twee keer aan dezelfde steen",
+        "Dezelfde domme fout maak je geen tweede keer."
+      ],
+      [
+        "Al draagt een aap een gouden ring,",
+        "het is en blijft een lelijk ding",
+        "Mooie spullen veranderen iemands aard niet."
+      ]
+    ],
+    "pl": [
+      [
+        "Jak sobie pościelesz,",
+        "tak się wyśpisz",
+        "Twój los zależy od tego, jak go przygotujesz."
+      ],
+      [
+        "Cudze chwalicie,",
+        "swego nie znacie",
+        "Podziwiamy obce, a nie doceniamy własnego."
+      ],
+      [
+        "Grosz do grosza,",
+        "a będzie kokosza",
+        "Małe oszczędności z czasem dają dużo."
+      ],
+      [
+        "Jaka Wigilia,",
+        "taki cały rok",
+        "Jak minie Wigilia, taki będzie nowy rok."
+      ],
+      [
+        "Nosił wilk razy kilka,",
+        "ponieśli i wilka",
+        "Kto często krzywdzi, w końcu sam poniesie karę."
+      ]
+    ]
   },
-  "objetos": [],
+  "objetos": [
+    [
+      "🥔",
+      "verduras",
+      "Patata",
+      "Potato",
+      "Batata",
+      "Patata",
+      "Pomme de terre",
+      "Kartoffel",
+      "Aardappel",
+      "Ziemniak"
+    ],
+    [
+      "🧅",
+      "verduras",
+      "Cebolla",
+      "Onion",
+      "Cebola",
+      "Cipolla",
+      "Oignon",
+      "Zwiebel",
+      "Ui",
+      "Cebula"
+    ],
+    [
+      "🧄",
+      "verduras",
+      "Ajo",
+      "Garlic",
+      "Alho",
+      "Aglio",
+      "Ail",
+      "Knoblauch",
+      "Knoflook",
+      "Czosnek"
+    ],
+    [
+      "🥦",
+      "verduras",
+      "Brócoli",
+      "Broccoli",
+      "Brócolis",
+      "Broccoli",
+      "Brocoli",
+      "Brokkoli",
+      "Broccoli",
+      "Brokuł"
+    ],
+    [
+      "🥒",
+      "verduras",
+      "Pepino",
+      "Cucumber",
+      "Pepino",
+      "Cetriolo",
+      "Concombre",
+      "Gurke",
+      "Komkommer",
+      "Ogórek"
+    ],
+    [
+      "🫑",
+      "verduras",
+      "Pimiento",
+      "Bell pepper",
+      "Pimentão",
+      "Peperone",
+      "Poivron",
+      "Paprika",
+      "Paprika",
+      "Papryka"
+    ],
+    [
+      "🐐",
+      "animal",
+      "Cabra",
+      "Goat",
+      "Cabra",
+      "Capra",
+      "Chèvre",
+      "Ziege",
+      "Geit",
+      "Koza"
+    ],
+    [
+      "🦆",
+      "animal",
+      "Pato",
+      "Duck",
+      "Pato",
+      "Anatra",
+      "Canard",
+      "Ente",
+      "Eend",
+      "Kaczka"
+    ],
+    [
+      "🍋",
+      "fruta",
+      "Limón",
+      "Lemon",
+      "Limão",
+      "Limone",
+      "Citron",
+      "Zitrone",
+      "Citroen",
+      "Cytryna"
+    ]
+  ],
   "curiosidades": {
-    "es": [],
-    "en": [],
-    "pt": [],
-    "it": [],
-    "fr": [],
-    "de": [],
-    "nl": [],
-    "pl": []
+    "es": [
+      "El Centro Virtual Cervantes tiene un «Refranero multilingüe» con unos 1.600 refranes españoles y sus parecidos en más de una docena de lenguas."
+    ],
+    "en": [
+      "In 1546, John Heywood published one of the first collections of English proverbs, written as a long dialogue in verse."
+    ],
+    "pt": [
+      "Em 1970, o folclorista potiguar Luís da Câmara Cascudo publicou «Locuções tradicionais no Brasil», sobre a origem de muitas expressões populares."
+    ],
+    "it": [
+      "Il poeta toscano Giuseppe Giusti raccolse centinaia di proverbi della sua terra: la «Raccolta di proverbi toscani» uscì nel 1853."
+    ],
+    "fr": [
+      "En 1842, Pierre-Marie Quitard publia un « Dictionnaire des proverbes » qui raconte l'histoire et l'origine de nombreux proverbes français."
+    ],
+    "de": [
+      "Karl Friedrich Wilhelm Wander sammelte im 19. Jahrhundert rund 250.000 Sprichwörter in seinem fünfbändigen „Deutschen Sprichwörter-Lexikon“."
+    ],
+    "nl": [
+      "Pieter Harrebomée gaf vanaf 1858 in drie delen het „Spreekwoordenboek der Nederlandsche taal” uit, met duizenden spreekwoorden."
+    ],
+    "pl": [
+      "W latach 1969–1978 ukazała się czterotomowa „Nowa księga przysłów i wyrażeń przysłowiowych polskich” pod redakcją Juliana Krzyżanowskiego."
+    ]
   },
-  "categorias": {},
-  "parejas": []
+  "categorias": {
+    "verduras": {
+      "es": "verduras",
+      "en": "vegetables",
+      "pt": "legumes",
+      "it": "verdure",
+      "fr": "des légumes",
+      "de": "Gemüse",
+      "nl": "groenten",
+      "pl": "warzywa"
+    }
+  },
+  "parejas": [
+    [
+      [
+        "🪥",
+        "Cepillo de dientes",
+        "Toothbrush",
+        "Escova de dentes",
+        "Spazzolino",
+        "Brosse à dents",
+        "Zahnbürste",
+        "Tandenborstel",
+        "Szczoteczka"
+      ],
+      [
+        "🦷",
+        "Diente",
+        "Tooth",
+        "Dente",
+        "Dente",
+        "Dent",
+        "Zahn",
+        "Tand",
+        "Ząb"
+      ],
+      {
+        "es": "Con el cepillo se limpian los dientes.",
+        "en": "A toothbrush cleans your teeth.",
+        "pt": "A escova limpa os dentes.",
+        "it": "Lo spazzolino pulisce i denti.",
+        "fr": "La brosse à dents nettoie les dents.",
+        "de": "Die Zahnbürste putzt die Zähne.",
+        "nl": "Met de tandenborstel poets je je tanden.",
+        "pl": "Szczoteczką myje się zęby."
+      }
+    ],
+    [
+      [
+        "🐶",
+        "Perro",
+        "Dog",
+        "Cachorro",
+        "Cane",
+        "Chien",
+        "Hund",
+        "Hond",
+        "Pies"
+      ],
+      [
+        "🦴",
+        "Hueso",
+        "Bone",
+        "Osso",
+        "Osso",
+        "Os",
+        "Knochen",
+        "Bot",
+        "Kość"
+      ],
+      {
+        "es": "Al perro le encanta el hueso.",
+        "en": "Dogs love a bone.",
+        "pt": "O cachorro adora osso.",
+        "it": "Il cane adora l'osso.",
+        "fr": "Le chien adore l'os.",
+        "de": "Der Hund liebt den Knochen.",
+        "nl": "De hond is dol op een bot.",
+        "pl": "Pies uwielbia kość."
+      }
+    ],
+    [
+      [
+        "🧦",
+        "Calcetines",
+        "Socks",
+        "Meias",
+        "Calzini",
+        "Chaussettes",
+        "Socken",
+        "Sokken",
+        "Skarpetki"
+      ],
+      [
+        "👞",
+        "Zapatos",
+        "Shoes",
+        "Sapatos",
+        "Scarpe",
+        "Chaussures",
+        "Schuhe",
+        "Schoenen",
+        "Buty"
+      ],
+      {
+        "es": "Primero los calcetines, luego los zapatos.",
+        "en": "First the socks, then the shoes.",
+        "pt": "Primeiro as meias, depois os sapatos.",
+        "it": "Prima i calzini, poi le scarpe.",
+        "fr": "D'abord les chaussettes, puis les chaussures.",
+        "de": "Erst die Socken, dann die Schuhe.",
+        "nl": "Eerst de sokken, dan de schoenen.",
+        "pl": "Najpierw skarpetki, potem buty."
+      }
+    ]
+  ]
 }
