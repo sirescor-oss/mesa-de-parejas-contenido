@@ -1,6 +1,6 @@
 {
- "version": 4,
- "actualizado": "2026-12-10",
+ "version": 5,
+ "actualizado": "2026-12-14",
  "refranes": {
   "es": [
    [
@@ -32,6 +32,16 @@
     "Donde las dan,",
     "las toman",
     "Quien hace algo malo acaba recibiendo lo mismo."
+   ],
+   [
+    "A buen hambre",
+    "no hay pan duro",
+    "Con hambre, cualquier comida sabe bien."
+   ],
+   [
+    "Las paredes",
+    "oyen",
+    "Cuidado con lo que dices: alguien puede estar escuchando."
    ]
   ],
   "mx": [
@@ -64,6 +74,11 @@
     "Al mejor cazador",
     "se le va la liebre",
     "Hasta el más hábil se equivoca."
+   ],
+   [
+    "Más vale atole con risas",
+    "que chocolate con lágrimas",
+    "Mejor algo sencillo con alegría que mucho lujo con tristeza."
    ]
   ],
   "co": [
@@ -118,6 +133,11 @@
     "Cuando el diablo no tiene qué hacer,",
     "con la cola mata moscas",
     "El aburrimiento lleva a hacer tonterías."
+   ],
+   [
+    "No hay que gastar pólvora",
+    "en chimangos",
+    "No malgastes esfuerzo en lo que no lo merece."
    ]
   ],
   "cl": [
@@ -172,6 +192,26 @@
     "Christmas comes",
     "but once a year",
     "Enjoy special days; they don't come often."
+   ],
+   [
+    "The proof of the pudding",
+    "is in the eating",
+    "You only know if something is good by trying it."
+   ],
+   [
+    "Hunger",
+    "is the best sauce",
+    "When you are hungry, simple food tastes wonderful."
+   ],
+   [
+    "Little strokes",
+    "fell great oaks",
+    "Small, steady efforts can achieve big things."
+   ],
+   [
+    "Better safe",
+    "than sorry",
+    "Being careful is wiser than having regrets later."
    ]
   ],
   "br": [
@@ -194,6 +234,11 @@
     "Devagar com o andor,",
     "que o santo é de barro",
     "Vá com calma, a situação é delicada."
+   ],
+   [
+    "Quem canta",
+    "seus males espanta",
+    "Cantar ajuda a afastar as tristezas."
    ]
   ],
   "it": [
@@ -221,6 +266,16 @@
     "Chi va al mulino",
     "s'infarina",
     "Chi frequenta certi ambienti ne porta i segni."
+   ],
+   [
+    "Santa Lucia,",
+    "il giorno più corto che ci sia",
+    "Intorno al 13 dicembre le giornate sono cortissime."
+   ],
+   [
+    "Campa cavallo",
+    "che l'erba cresce",
+    "Si aspetta a lungo qualcosa che tarda ad arrivare."
    ]
   ],
   "fr": [
@@ -248,6 +303,16 @@
     "À cœur vaillant,",
     "rien d'impossible",
     "Avec du courage, on peut tout surmonter."
+   ],
+   [
+    "À la Sainte-Luce,",
+    "les jours croissent du saut d'une puce",
+    "Mi-décembre, les journées rallongent à peine."
+   ],
+   [
+    "Chacun voit midi",
+    "à sa porte",
+    "Chacun juge les choses à sa façon."
    ]
   ],
   "de": [
@@ -285,6 +350,26 @@
     "Eile",
     "mit Weile",
     "Wer sich zu sehr beeilt, macht Fehler."
+   ],
+   [
+    "Wer zuerst kommt,",
+    "mahlt zuerst",
+    "Wer früh da ist, ist als Erster dran."
+   ],
+   [
+    "Der Ton",
+    "macht die Musik",
+    "Wie man etwas sagt, ist genauso wichtig wie was."
+   ],
+   [
+    "Es ist noch kein Meister",
+    "vom Himmel gefallen",
+    "Jeder muss erst üben, bevor er etwas gut kann."
+   ],
+   [
+    "Alle Wege",
+    "führen nach Rom",
+    "Es gibt viele Wege zum selben Ziel."
    ]
   ],
   "nl": [
@@ -322,6 +407,16 @@
     "Geen rook",
     "zonder vuur",
     "Achter een gerucht zit vaak iets waars."
+   ],
+   [
+    "Eind goed,",
+    "al goed",
+    "Als het goed afloopt, is de rest vergeten."
+   ],
+   [
+    "Kleine potjes",
+    "hebben grote oren",
+    "Kinderen horen meer dan je denkt."
    ]
   ],
   "pl": [
@@ -364,6 +459,16 @@
     "Cicha woda",
     "brzegi rwie",
     "Spokojni ludzie potrafią zaskoczyć."
+   ],
+   [
+    "Lepiej dmuchać",
+    "na zimne",
+    "Lepiej być ostrożnym zawczasu."
+   ],
+   [
+    "Śpiesz się",
+    "powoli",
+    "Nie działaj w pośpiechu, bo popełnisz błędy."
    ]
   ]
  },
@@ -907,32 +1012,76 @@
    "Erbsen",
    "Erwten",
    "Groszek"
+  ],
+  [
+   "🦉",
+   "animal",
+   "Búho",
+   "Owl",
+   "Coruja",
+   "Gufo",
+   "Hibou",
+   "Eule",
+   "Uil",
+   "Sowa"
+  ],
+  [
+   "🐿️",
+   "animal",
+   "Ardilla",
+   "Squirrel",
+   "Esquilo",
+   "Scoiattolo",
+   "Écureuil",
+   "Eichhörnchen",
+   "Eekhoorn",
+   "Wiewiórka"
+  ],
+  [
+   "🥥",
+   "fruta",
+   "Coco",
+   "Coconut",
+   "Coco",
+   "Cocco",
+   "Noix de coco",
+   "Kokosnuss",
+   "Kokosnoot",
+   "Kokos"
   ]
  ],
  "curiosidades": {
   "es": [
-   "El Centro Virtual Cervantes tiene un «Refranero multilingüe» con unos 1.600 refranes españoles y sus parecidos en más de una docena de lenguas."
+   "El Centro Virtual Cervantes tiene un «Refranero multilingüe» con unos 1.600 refranes españoles y sus parecidos en más de una docena de lenguas.",
+   "«Las paredes oyen» se suele relacionar con Catalina de Médici, reina de Francia en el siglo XVI: se contaba que su palacio tenía conductos ocultos para escuchar conversaciones."
   ],
   "en": [
-   "In 1546, John Heywood published one of the first collections of English proverbs, written as a long dialogue in verse."
+   "In 1546, John Heywood published one of the first collections of English proverbs, written as a long dialogue in verse.",
+   "«The proof of the pudding is in the eating» was already written in 1605 as «All the proof of a pudding is in the eating»."
   ],
   "pt": [
-   "Em 1970, o folclorista potiguar Luís da Câmara Cascudo publicou «Locuções tradicionais no Brasil», sobre a origem de muitas expressões populares."
+   "Em 1970, o folclorista potiguar Luís da Câmara Cascudo publicou «Locuções tradicionais no Brasil», sobre a origem de muitas expressões populares.",
+   "«Quem canta seus males espanta» tem um irmão em espanhol: «Quien canta su mal espanta»."
   ],
   "it": [
-   "Il poeta toscano Giuseppe Giusti raccolse centinaia di proverbi della sua terra: la «Raccolta di proverbi toscani» uscì nel 1853."
+   "Il poeta toscano Giuseppe Giusti raccolse centinaia di proverbi della sua terra: la «Raccolta di proverbi toscani» uscì nel 1853.",
+   "«Santa Lucia, il giorno più corto che ci sia» viene da prima del 1582: con il vecchio calendario, il 13 dicembre cadeva vicino al solstizio d'inverno."
   ],
   "fr": [
-   "En 1842, Pierre-Marie Quitard publia un « Dictionnaire des proverbes » qui raconte l'histoire et l'origine de nombreux proverbes français."
+   "En 1842, Pierre-Marie Quitard publia un « Dictionnaire des proverbes » qui raconte l'histoire et l'origine de nombreux proverbes français.",
+   "Le dicton de la Sainte-Luce est très ancien : au XIVe siècle, on disait déjà « le jour croist du sault d'une puce »."
   ],
   "de": [
-   "Karl Friedrich Wilhelm Wander sammelte im 19. Jahrhundert rund 250.000 Sprichwörter in seinem fünfbändigen „Deutschen Sprichwörter-Lexikon“."
+   "Karl Friedrich Wilhelm Wander sammelte im 19. Jahrhundert rund 250.000 Sprichwörter in seinem fünfbändigen „Deutschen Sprichwörter-Lexikon“.",
+   "„Wer zuerst kommt, mahlt zuerst“ stammt aus der Zeit der Mühlen: Wer sein Korn zuerst brachte, bekam es auch zuerst gemahlen."
   ],
   "nl": [
-   "Pieter Harrebomée gaf vanaf 1858 in drie delen het „Spreekwoordenboek der Nederlandsche taal” uit, met duizenden spreekwoorden."
+   "Pieter Harrebomée gaf vanaf 1858 in drie delen het „Spreekwoordenboek der Nederlandsche taal” uit, met duizenden spreekwoorden.",
+   "„Eind goed, al goed” stond al in 1614 in een boek van de Amsterdamse dichter Roemer Visscher."
   ],
   "pl": [
-   "W latach 1969–1978 ukazała się czterotomowa „Nowa księga przysłów i wyrażeń przysłowiowych polskich” pod redakcją Juliana Krzyżanowskiego."
+   "W latach 1969–1978 ukazała się czterotomowa „Nowa księga przysłów i wyrażeń przysłowiowych polskich” pod redakcją Juliana Krzyżanowskiego.",
+   "„Śpiesz się powoli” to dosłowne tłumaczenie łacińskiego „Festina lente”."
   ]
  },
  "categorias": {
@@ -1048,6 +1197,108 @@
     "de": "Erst die Socken, dann die Schuhe.",
     "nl": "Eerst de sokken, dan de schoenen.",
     "pl": "Najpierw skarpetki, potem buty."
+   }
+  ],
+  [
+   [
+    "🐑",
+    "Oveja",
+    "Sheep",
+    "Ovelha",
+    "Pecora",
+    "Mouton",
+    "Schaf",
+    "Schaap",
+    "Owca"
+   ],
+   [
+    "🧶",
+    "Lana",
+    "Wool",
+    "Lã",
+    "Lana",
+    "Laine",
+    "Wolle",
+    "Wol",
+    "Wełna"
+   ],
+   {
+    "es": "La lana sale de la oveja.",
+    "en": "Wool comes from sheep.",
+    "pt": "A lã vem da ovelha.",
+    "it": "La lana viene dalla pecora.",
+    "fr": "La laine vient du mouton.",
+    "de": "Wolle kommt vom Schaf.",
+    "nl": "Wol komt van het schaap.",
+    "pl": "Wełna pochodzi od owcy."
+   }
+  ],
+  [
+   [
+    "🍲",
+    "Sopa",
+    "Soup",
+    "Sopa",
+    "Zuppa",
+    "Soupe",
+    "Suppe",
+    "Soep",
+    "Zupa"
+   ],
+   [
+    "🥄",
+    "Cuchara",
+    "Spoon",
+    "Colher",
+    "Cucchiaio",
+    "Cuillère",
+    "Löffel",
+    "Lepel",
+    "Łyżka"
+   ],
+   {
+    "es": "La sopa se come con cuchara.",
+    "en": "We eat soup with a spoon.",
+    "pt": "A sopa se toma de colher.",
+    "it": "La zuppa si mangia col cucchiaio.",
+    "fr": "On mange la soupe avec une cuillère.",
+    "de": "Suppe isst man mit dem Löffel.",
+    "nl": "Soep eet je met een lepel.",
+    "pl": "Zupę je się łyżką."
+   }
+  ],
+  [
+   [
+    "🍞",
+    "Pan",
+    "Bread",
+    "Pão",
+    "Pane",
+    "Pain",
+    "Brot",
+    "Brood",
+    "Chleb"
+   ],
+   [
+    "🧈",
+    "Mantequilla",
+    "Butter",
+    "Manteiga",
+    "Burro",
+    "Beurre",
+    "Butter",
+    "Boter",
+    "Masło"
+   ],
+   {
+    "es": "Pan con mantequilla para desayunar.",
+    "en": "Bread and butter for breakfast.",
+    "pt": "Pão com manteiga no café da manhã.",
+    "it": "Pane e burro a colazione.",
+    "fr": "Du pain et du beurre au petit-déjeuner.",
+    "de": "Brot mit Butter zum Frühstück.",
+    "nl": "Brood met boter bij het ontbijt.",
+    "pl": "Chleb z masłem na śniadanie."
    }
   ]
  ]
