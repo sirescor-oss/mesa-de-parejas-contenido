@@ -1,6 +1,6 @@
 {
- "version": 5,
- "actualizado": "2026-12-14",
+ "version": 6,
+ "actualizado": "2026-12-15",
  "refranes": {
   "es": [
    [
@@ -42,6 +42,31 @@
     "Las paredes",
     "oyen",
     "Cuidado con lo que dices: alguien puede estar escuchando."
+   ],
+   [
+    "Por Santa Lucía,",
+    "mengua la noche y crece el día",
+    "Desde mediados de diciembre los días empiezan a alargarse."
+   ],
+   [
+    "En diciembre,",
+    "leña y duerme",
+    "En pleno invierno toca calentarse y descansar."
+   ],
+   [
+    "Contigo pan",
+    "y cebolla",
+    "Con amor se vive feliz aunque haya poco."
+   ],
+   [
+    "Amor con amor",
+    "se paga",
+    "El cariño se devuelve con cariño."
+   ],
+   [
+    "El amor y la tos",
+    "no se pueden ocultar",
+    "Cuando alguien está enamorado, se le nota."
    ]
   ],
   "mx": [
@@ -79,6 +104,16 @@
     "Más vale atole con risas",
     "que chocolate con lágrimas",
     "Mejor algo sencillo con alegría que mucho lujo con tristeza."
+   ],
+   [
+    "Al nopal solo lo van a ver",
+    "cuando tiene tunas",
+    "Algunos solo se acercan cuando pueden sacar provecho."
+   ],
+   [
+    "Más vale paso que dure",
+    "y no trote que canse",
+    "Es mejor avanzar despacio pero sin parar."
    ]
   ],
   "co": [
@@ -116,6 +151,16 @@
     "A papaya puesta,",
     "papaya partida",
     "Si das la oportunidad, alguien la aprovechará."
+   ],
+   [
+    "Cada loro",
+    "en su estaca",
+    "Cada uno debe ocuparse de lo suyo."
+   ],
+   [
+    "El vivo vive del bobo",
+    "y el bobo de papá y mamá",
+    "Hay quien se aprovecha de los demás."
    ]
   ],
   "ar": [
@@ -138,6 +183,11 @@
     "No hay que gastar pólvora",
     "en chimangos",
     "No malgastes esfuerzo en lo que no lo merece."
+   ],
+   [
+    "Al mejor cazador",
+    "se le escapa la liebre",
+    "Hasta el más hábil se equivoca alguna vez."
    ]
   ],
   "cl": [
@@ -165,6 +215,11 @@
     "Pa' qué te metís",
     "en camisa de once varas",
     "No te compliques con lo que no te corresponde."
+   ],
+   [
+    "Más vale llegar a tiempo",
+    "que ser invitado",
+    "Llegar en el momento justo vale más que una invitación."
    ]
   ],
   "en": [
@@ -212,6 +267,16 @@
     "Better safe",
     "than sorry",
     "Being careful is wiser than having regrets later."
+   ],
+   [
+    "Love is",
+    "blind",
+    "When you love someone, you don't see their faults."
+   ],
+   [
+    "All's fair",
+    "in love and war",
+    "In love, people don't always follow the rules."
    ]
   ],
   "br": [
@@ -239,6 +304,16 @@
     "Quem canta",
     "seus males espanta",
     "Cantar ajuda a afastar as tristezas."
+   ],
+   [
+    "Longe dos olhos,",
+    "longe do coração",
+    "Quando estamos longe, esquecemos com mais facilidade."
+   ],
+   [
+    "Amor com amor",
+    "se paga",
+    "O carinho se retribui com carinho."
    ]
   ],
   "it": [
@@ -276,6 +351,21 @@
     "Campa cavallo",
     "che l'erba cresce",
     "Si aspetta a lungo qualcosa che tarda ad arrivare."
+   ],
+   [
+    "L'amore non è bello",
+    "se non è litigarello",
+    "Qualche litigio fa parte dell'amore."
+   ],
+   [
+    "Lontano dagli occhi,",
+    "lontano dal cuore",
+    "Quando si è lontani, si dimentica più facilmente."
+   ],
+   [
+    "Il primo amore",
+    "non si scorda mai",
+    "Il primo amore resta sempre nel cuore."
    ]
   ],
   "fr": [
@@ -313,6 +403,11 @@
     "Chacun voit midi",
     "à sa porte",
     "Chacun juge les choses à sa façon."
+   ],
+   [
+    "L'amour",
+    "rend aveugle",
+    "Quand on aime, on ne voit pas les défauts."
    ]
   ],
   "de": [
@@ -370,6 +465,21 @@
     "Alle Wege",
     "führen nach Rom",
     "Es gibt viele Wege zum selben Ziel."
+   ],
+   [
+    "Liebe geht",
+    "durch den Magen",
+    "Mit gutem Essen gewinnt man Herzen."
+   ],
+   [
+    "Alte Liebe",
+    "rostet nicht",
+    "Eine alte Liebe vergeht nicht."
+   ],
+   [
+    "Was sich liebt,",
+    "das neckt sich",
+    "Wer sich mag, zieht sich gern auf."
    ]
   ],
   "nl": [
@@ -417,6 +527,16 @@
     "Kleine potjes",
     "hebben grote oren",
     "Kinderen horen meer dan je denkt."
+   ],
+   [
+    "Liefde maakt",
+    "blind",
+    "Wie verliefd is, ziet geen fouten."
+   ],
+   [
+    "De liefde van de man",
+    "gaat door de maag",
+    "Met lekker eten win je een hart."
    ]
   ],
   "pl": [
@@ -469,6 +589,21 @@
     "Śpiesz się",
     "powoli",
     "Nie działaj w pośpiechu, bo popełnisz błędy."
+   ],
+   [
+    "Stara miłość",
+    "nie rdzewieje",
+    "Dawna miłość nigdy nie mija."
+   ],
+   [
+    "Kto się czubi,",
+    "ten się lubi",
+    "Ci, którzy się droczą, zwykle się lubią."
+   ],
+   [
+    "Przez żołądek",
+    "do serca",
+    "Dobrym jedzeniem zdobywa się serce."
    ]
   ]
  },
