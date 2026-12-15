@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "actualizado": "2026-12-15",
  "refranes": {
   "es": [
@@ -1183,6 +1183,78 @@
    "Kokosnuss",
    "Kokosnoot",
    "Kokos"
+  ],
+  [
+   "💌",
+   "amor",
+   "Carta",
+   "Letter",
+   "Carta",
+   "Lettera",
+   "Lettre",
+   "Brief",
+   "Brief",
+   "List"
+  ],
+  [
+   "💍",
+   "amor",
+   "Anillo",
+   "Ring",
+   "Anel",
+   "Anello",
+   "Bague",
+   "Ring",
+   "Ring",
+   "Pierścionek"
+  ],
+  [
+   "❤️",
+   "amor",
+   "Corazón",
+   "Heart",
+   "Coração",
+   "Cuore",
+   "Cœur",
+   "Herz",
+   "Hart",
+   "Serce"
+  ],
+  [
+   "🧸",
+   "amor",
+   "Peluche",
+   "Teddy",
+   "Ursinho",
+   "Orsetto",
+   "Nounours",
+   "Teddybär",
+   "Teddybeer",
+   "Miś"
+  ],
+  [
+   "💐",
+   "amor",
+   "Ramo",
+   "Bouquet",
+   "Buquê",
+   "Bouquet",
+   "Bouquet",
+   "Blumenstrauß",
+   "Boeket",
+   "Bukiet"
+  ],
+  [
+   "💋",
+   "amor",
+   "Beso",
+   "Kiss",
+   "Beijo",
+   "Bacio",
+   "Bisou",
+   "Kuss",
+   "Kus",
+   "Buziak"
   ]
  ],
  "curiosidades": {
@@ -1229,6 +1301,16 @@
    "de": "Gemüse",
    "nl": "groenten",
    "pl": "warzywa"
+  },
+  "amor": {
+   "es": "amor",
+   "en": "love",
+   "pt": "amor",
+   "it": "amore",
+   "fr": "amour",
+   "de": "Liebe",
+   "nl": "liefde",
+   "pl": "miłość"
   }
  },
  "parejas": [
